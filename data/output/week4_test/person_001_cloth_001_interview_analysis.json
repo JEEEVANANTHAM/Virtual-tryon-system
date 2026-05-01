@@ -1,0 +1,112 @@
+{
+    "success": true,
+    "output_path": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\week4_test\\person_001_cloth_001_final.jpg",
+    "occasion": "interview",
+    "intermediate_paths": {
+        "warped": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\week4_test\\person_001_cloth_001_warped.jpg",
+        "composed": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\week4_test\\person_001_cloth_001_composed.jpg",
+        "final": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\week4_test\\person_001_cloth_001_final.jpg"
+    },
+    "body_info": {
+        "left_shoulder": [
+            455,
+            265
+        ],
+        "right_shoulder": [
+            320,
+            266
+        ],
+        "left_hip": [
+            433,
+            506
+        ],
+        "right_hip": [
+            349,
+            500
+        ],
+        "left_elbow": [
+            467,
+            404
+        ],
+        "right_elbow": [
+            307,
+            406
+        ],
+        "shoulder_midpoint": [
+            387,
+            265
+        ],
+        "hip_midpoint": [
+            391,
+            503
+        ],
+        "shoulder_width": 135,
+        "torso_height": 241,
+        "center_x": 387
+    },
+    "garment_info": {
+        "dominant_color": [
+            239,
+            239,
+            239
+        ],
+        "contrast": "High",
+        "texture": "Smooth / Solid",
+        "type": "Unknown"
+    },
+    "suitability": {
+        "verdict": "ACCEPTABLE",
+        "occasion_score": 58.0,
+        "confidence": 0.2,
+        "features": {
+            "color_dominance": "neutral",
+            "contrast_level": "high",
+            "texture_density": "light",
+            "silhouette_perception": "slim",
+            "raw_values": {
+                "color_v": 114.82842925140734,
+                "color_s": 117.27390739939419,
+                "contrast_std": 80.89018035705342,
+                "lbp_entropy": 2.72583857233614,
+                "aspect_ratio": 0.38186813186813184,
+                "solidity": 0.893934303106965,
+                "dominant_colors": [
+                    "#3e5f72",
+                    "#f4f2f2",
+                    "#dde0e6"
+                ]
+            }
+        },
+        "explanation": {
+            "short": "ACCEPTABLE - Suitable if you keep it simple and professional",
+            "medium": "This outfit works for interview with some reservations.\nWhy: Suitable if you keep it simple and professional\nTip: Look for solid colors or very subtle patterns instead of high contrast designs.",
+            "detailed": "This outfit works for interview with some reservations.\n\nInterviews call for professional, conservative, and distraction-free attire.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 45%).\n- Strong contrast patterns are clearly visible (variation: 81).\n- Clean, smooth or minimally textured fabric detected (texture complexity: 2.73).\n- The outfit creates a fitted, structured silhouette.\n\nAnalysis details:\n- Why: Suitable if you keep it simple and professional\n- Also: Default fallback\n\nSuggestions for improvement:\n- Look for solid colors or very subtle patterns instead of high contrast designs.",
+            "suggestions": [
+                "Look for solid colors or very subtle patterns instead of high contrast designs."
+            ],
+            "verdict": "ACCEPTABLE",
+            "confidence": 0.2
+        },
+        "matched_rules": [
+            {
+                "id": 37,
+                "priority": 100,
+                "conditions": {
+                    "occasion": "interview"
+                },
+                "verdict": "ACCEPTABLE",
+                "reason": "Suitable if you keep it simple and professional",
+                "confidence": 0.3
+            },
+            {
+                "id": 99,
+                "priority": 999,
+                "conditions": {},
+                "verdict": "ACCEPTABLE",
+                "reason": "Default fallback",
+                "confidence": 0.1
+            }
+        ],
+        "timestamp": "2026-03-25T02:01:29.208764"
+    }
+}

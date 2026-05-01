@@ -1,0 +1,1743 @@
+{
+    "82ddee51fa3f458091eae13eee3e3c6d": {
+        "job_id": "82ddee51fa3f458091eae13eee3e3c6d",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Adhaa.jpeg",
+            "cloth_image": "test_cloth_shirt_1774424718395.png",
+            "occasion": "casual"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_cc3746c9_cloth_cc3746c9_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 89.5,
+                "confidence": 0.3,
+                "features": {
+                    "color_dominance": "dark",
+                    "contrast_level": "high",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "medium",
+                    "raw_values": {
+                        "color_v": 65.98425849212892,
+                        "color_s": 85.42336371168204,
+                        "contrast_std": 85.24528802724724,
+                        "lbp_entropy": 2.902881224353151,
+                        "aspect_ratio": 0.5466666666666666,
+                        "solidity": 0.9081120144534779,
+                        "dominant_colors": [
+                            "#f4f1f0",
+                            "#2b4041",
+                            "#bfc3c7"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Textured dark pieces are stylish and comfortable for everyday wear",
+                    "medium": "Great choice for casual!\nWhy: Textured dark pieces are stylish and comfortable for everyday wear",
+                    "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The outfit uses dark, subdued colors (brightness score: 25%).\n- Strong contrast patterns are clearly visible (variation: 85).\n- Complex or busy texture patterns detected (texture complexity: 2.90).\n- The outfit shows a standard regular fit.\n\nAnalysis details:\n- Why: Textured dark pieces are stylish and comfortable for everyday wear\n- Also: Casual occasions accept most clothing choices\n- Additionally: Default fallback\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.3
+                },
+                "matched_rules": [
+                    {
+                        "id": 24,
+                        "priority": 42,
+                        "conditions": {
+                            "color_dominance": "dark",
+                            "texture_density": "heavy",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Textured dark pieces are stylish and comfortable for everyday wear",
+                        "confidence": 0.8
+                    },
+                    {
+                        "id": 40,
+                        "priority": 103,
+                        "conditions": {
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Casual occasions accept most clothing choices",
+                        "confidence": 0.6
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T13:43:52.982973"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T13:43:09.611271",
+        "completed_at": "2026-03-25T13:43:52.997636"
+    },
+    "30b9edbb90324f06a3a84777def8441a": {
+        "job_id": "30b9edbb90324f06a3a84777def8441a",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Adhaa.jpeg",
+            "cloth_image": "test_cloth_shirt_1774424718395.png",
+            "occasion": "casual"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_515f894a_cloth_515f894a_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 89.5,
+                "confidence": 0.3,
+                "features": {
+                    "color_dominance": "dark",
+                    "contrast_level": "high",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "medium",
+                    "raw_values": {
+                        "color_v": 65.48688931824539,
+                        "color_s": 85.74993099641213,
+                        "contrast_std": 85.24528802724724,
+                        "lbp_entropy": 2.902881224353151,
+                        "aspect_ratio": 0.5466666666666666,
+                        "solidity": 0.9081120144534779,
+                        "dominant_colors": [
+                            "#f4f1f0",
+                            "#2b4041",
+                            "#bec2c6"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Textured dark pieces are stylish and comfortable for everyday wear",
+                    "medium": "Great choice for casual!\nWhy: Textured dark pieces are stylish and comfortable for everyday wear",
+                    "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The outfit uses dark, subdued colors (brightness score: 25%).\n- Strong contrast patterns are clearly visible (variation: 85).\n- Complex or busy texture patterns detected (texture complexity: 2.90).\n- The outfit shows a standard regular fit.\n\nAnalysis details:\n- Why: Textured dark pieces are stylish and comfortable for everyday wear\n- Also: Casual occasions accept most clothing choices\n- Additionally: Default fallback\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.3
+                },
+                "matched_rules": [
+                    {
+                        "id": 24,
+                        "priority": 42,
+                        "conditions": {
+                            "color_dominance": "dark",
+                            "texture_density": "heavy",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Textured dark pieces are stylish and comfortable for everyday wear",
+                        "confidence": 0.8
+                    },
+                    {
+                        "id": 40,
+                        "priority": 103,
+                        "conditions": {
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Casual occasions accept most clothing choices",
+                        "confidence": 0.6
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T13:43:53.123818"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T13:43:15.527303",
+        "completed_at": "2026-03-25T13:43:53.144502"
+    },
+    "a2fd53e6da444c31ac92826a548c8ac3": {
+        "job_id": "a2fd53e6da444c31ac92826a548c8ac3",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Adhaa.jpeg",
+            "cloth_image": "test_cloth_shirt_1774424718395.png",
+            "occasion": "casual"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_de2a07f2_cloth_de2a07f2_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 89.5,
+                "confidence": 0.3,
+                "features": {
+                    "color_dominance": "dark",
+                    "contrast_level": "high",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "medium",
+                    "raw_values": {
+                        "color_v": 65.4343828364439,
+                        "color_s": 85.5327389244914,
+                        "contrast_std": 85.24528802724724,
+                        "lbp_entropy": 2.902881224353151,
+                        "aspect_ratio": 0.5466666666666666,
+                        "solidity": 0.9081120144534779,
+                        "dominant_colors": [
+                            "#bec2c6",
+                            "#2b3f41",
+                            "#f4f1f0"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Textured dark pieces are stylish and comfortable for everyday wear",
+                    "medium": "Great choice for casual!\nWhy: Textured dark pieces are stylish and comfortable for everyday wear",
+                    "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The outfit uses dark, subdued colors (brightness score: 25%).\n- Strong contrast patterns are clearly visible (variation: 85).\n- Complex or busy texture patterns detected (texture complexity: 2.90).\n- The outfit shows a standard regular fit.\n\nAnalysis details:\n- Why: Textured dark pieces are stylish and comfortable for everyday wear\n- Also: Casual occasions accept most clothing choices\n- Additionally: Default fallback\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.3
+                },
+                "matched_rules": [
+                    {
+                        "id": 24,
+                        "priority": 42,
+                        "conditions": {
+                            "color_dominance": "dark",
+                            "texture_density": "heavy",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Textured dark pieces are stylish and comfortable for everyday wear",
+                        "confidence": 0.8
+                    },
+                    {
+                        "id": 40,
+                        "priority": 103,
+                        "conditions": {
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Casual occasions accept most clothing choices",
+                        "confidence": 0.6
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T13:51:29.132082"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T13:51:02.750699",
+        "completed_at": "2026-03-25T13:51:29.147686"
+    },
+    "4ad3df76a2744fbe9751b31a686207ba": {
+        "job_id": "4ad3df76a2744fbe9751b31a686207ba",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Adhaa.jpeg",
+            "cloth_image": "test_cloth_shirt_1774424718395.png",
+            "occasion": "casual"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_c3aac826_cloth_c3aac826_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 89.5,
+                "confidence": 0.3,
+                "features": {
+                    "color_dominance": "dark",
+                    "contrast_level": "high",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "medium",
+                    "raw_values": {
+                        "color_v": 66.13623751387338,
+                        "color_s": 85.05965593784703,
+                        "contrast_std": 85.24528802724724,
+                        "lbp_entropy": 2.902881224353151,
+                        "aspect_ratio": 0.5466666666666666,
+                        "solidity": 0.9081120144534779,
+                        "dominant_colors": [
+                            "#bfc3c7",
+                            "#2c4042",
+                            "#f4f1f0"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Textured dark pieces are stylish and comfortable for everyday wear",
+                    "medium": "Great choice for casual!\nWhy: Textured dark pieces are stylish and comfortable for everyday wear",
+                    "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The outfit uses dark, subdued colors (brightness score: 25%).\n- Strong contrast patterns are clearly visible (variation: 85).\n- Complex or busy texture patterns detected (texture complexity: 2.90).\n- The outfit shows a standard regular fit.\n\nAnalysis details:\n- Why: Textured dark pieces are stylish and comfortable for everyday wear\n- Also: Casual occasions accept most clothing choices\n- Additionally: Default fallback\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.3
+                },
+                "matched_rules": [
+                    {
+                        "id": 24,
+                        "priority": 42,
+                        "conditions": {
+                            "color_dominance": "dark",
+                            "texture_density": "heavy",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Textured dark pieces are stylish and comfortable for everyday wear",
+                        "confidence": 0.8
+                    },
+                    {
+                        "id": 40,
+                        "priority": 103,
+                        "conditions": {
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Casual occasions accept most clothing choices",
+                        "confidence": 0.6
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T14:16:40.909787"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T14:16:03.104371",
+        "completed_at": "2026-03-25T14:16:40.936440"
+    },
+    "171bb81972d64cb8bab00c4171896b6a": {
+        "job_id": "171bb81972d64cb8bab00c4171896b6a",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Adhaa.jpeg",
+            "cloth_image": "test_cloth_shirt_1774424718395.png",
+            "occasion": "casual"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_f957162c_cloth_f957162c_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 89.5,
+                "confidence": 0.3,
+                "features": {
+                    "color_dominance": "dark",
+                    "contrast_level": "high",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "medium",
+                    "raw_values": {
+                        "color_v": 65.97982001636268,
+                        "color_s": 84.84646850286347,
+                        "contrast_std": 85.24528802724724,
+                        "lbp_entropy": 2.902881224353151,
+                        "aspect_ratio": 0.5466666666666666,
+                        "solidity": 0.9081120144534779,
+                        "dominant_colors": [
+                            "#bec2c6",
+                            "#2c3f41",
+                            "#f3f0ef"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Textured dark pieces are stylish and comfortable for everyday wear",
+                    "medium": "Great choice for casual!\nWhy: Textured dark pieces are stylish and comfortable for everyday wear",
+                    "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The outfit uses dark, subdued colors (brightness score: 25%).\n- Strong contrast patterns are clearly visible (variation: 85).\n- Complex or busy texture patterns detected (texture complexity: 2.90).\n- The outfit shows a standard regular fit.\n\nAnalysis details:\n- Why: Textured dark pieces are stylish and comfortable for everyday wear\n- Also: Casual occasions accept most clothing choices\n- Additionally: Default fallback\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.3
+                },
+                "matched_rules": [
+                    {
+                        "id": 24,
+                        "priority": 42,
+                        "conditions": {
+                            "color_dominance": "dark",
+                            "texture_density": "heavy",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Textured dark pieces are stylish and comfortable for everyday wear",
+                        "confidence": 0.8
+                    },
+                    {
+                        "id": 40,
+                        "priority": 103,
+                        "conditions": {
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Casual occasions accept most clothing choices",
+                        "confidence": 0.6
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T14:16:42.115110"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T14:16:04.555299",
+        "completed_at": "2026-03-25T14:16:42.132769"
+    },
+    "0f3a1a45c05541869f422eb0bab976d2": {
+        "job_id": "0f3a1a45c05541869f422eb0bab976d2",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "test_person_standard_1774424702359.png",
+            "cloth_image": "test_cloth_shirt_1774424718395.png",
+            "occasion": "outdoor"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_74a8deb7_cloth_74a8deb7_final.jpg",
+            "suitability": {
+                "verdict": "AVOID",
+                "occasion_score": 16.0,
+                "confidence": 0.3,
+                "features": {
+                    "color_dominance": "dark",
+                    "contrast_level": "high",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "medium",
+                    "raw_values": {
+                        "color_v": 65.96443341604588,
+                        "color_s": 85.7320099255578,
+                        "contrast_std": 85.24528802724724,
+                        "lbp_entropy": 2.902881224353151,
+                        "aspect_ratio": 0.5466666666666666,
+                        "solidity": 0.9081120144534779,
+                        "dominant_colors": [
+                            "#2b3f41",
+                            "#f3f0ef",
+                            "#bec2c6"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "AVOID - Dark heavy fabrics absorb heat and feel uncomfortable outdoors",
+                    "medium": "We recommend avoiding this for outdoor.\nWhy: Dark heavy fabrics absorb heat and feel uncomfortable outdoors\nTip: Dark fabrics absorb heat; lighter colors are more comfortable for outdoor activities.",
+                    "detailed": "We recommend avoiding this for outdoor.\n\nOutdoor wear should be comfortable, practical, and weather-appropriate.\n\nFeatures detected:\n- The outfit uses dark, subdued colors (brightness score: 25%).\n- Strong contrast patterns are clearly visible (variation: 85).\n- Complex or busy texture patterns detected (texture complexity: 2.90).\n- The outfit shows a standard regular fit.\n\nAnalysis details:\n- Why: Dark heavy fabrics absorb heat and feel uncomfortable outdoors\n- Also: Most comfortable clothing works for outdoors\n- Additionally: Default fallback\n\nSuggestions for improvement:\n- Dark fabrics absorb heat; lighter colors are more comfortable for outdoor activities.\n- Heavy fabrics might be too warm or restrictive; try breathable, lighter materials.",
+                    "suggestions": [
+                        "Dark fabrics absorb heat; lighter colors are more comfortable for outdoor activities.",
+                        "Heavy fabrics might be too warm or restrictive; try breathable, lighter materials."
+                    ],
+                    "verdict": "AVOID",
+                    "confidence": 0.3
+                },
+                "matched_rules": [
+                    {
+                        "id": 29,
+                        "priority": 51,
+                        "conditions": {
+                            "color_dominance": "dark",
+                            "texture_density": "heavy",
+                            "occasion": "outdoor"
+                        },
+                        "verdict": "AVOID",
+                        "reason": "Dark heavy fabrics absorb heat and feel uncomfortable outdoors",
+                        "confidence": 0.85
+                    },
+                    {
+                        "id": 41,
+                        "priority": 104,
+                        "conditions": {
+                            "occasion": "outdoor"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Most comfortable clothing works for outdoors",
+                        "confidence": 0.5
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T18:09:19.667102"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T18:09:05.016424",
+        "completed_at": "2026-03-25T18:09:19.687583"
+    },
+    "53c4bbab2ea546da934ea2c1a49084dc": {
+        "job_id": "53c4bbab2ea546da934ea2c1a49084dc",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "test_person_standard_1774424702359.png",
+            "cloth_image": "test_cloth_shirt_1774424718395.png",
+            "occasion": "outdoor"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_8877bed8_cloth_8877bed8_final.jpg",
+            "suitability": {
+                "verdict": "AVOID",
+                "occasion_score": 16.0,
+                "confidence": 0.3,
+                "features": {
+                    "color_dominance": "dark",
+                    "contrast_level": "high",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "medium",
+                    "raw_values": {
+                        "color_v": 65.42341118957131,
+                        "color_s": 85.38375882672425,
+                        "contrast_std": 85.24528802724724,
+                        "lbp_entropy": 2.902881224353151,
+                        "aspect_ratio": 0.5466666666666666,
+                        "solidity": 0.9081120144534779,
+                        "dominant_colors": [
+                            "#2b3f41",
+                            "#f3f0ef",
+                            "#bfc3c7"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "AVOID - Dark heavy fabrics absorb heat and feel uncomfortable outdoors",
+                    "medium": "We recommend avoiding this for outdoor.\nWhy: Dark heavy fabrics absorb heat and feel uncomfortable outdoors\nTip: Dark fabrics absorb heat; lighter colors are more comfortable for outdoor activities.",
+                    "detailed": "We recommend avoiding this for outdoor.\n\nOutdoor wear should be comfortable, practical, and weather-appropriate.\n\nFeatures detected:\n- The outfit uses dark, subdued colors (brightness score: 25%).\n- Strong contrast patterns are clearly visible (variation: 85).\n- Complex or busy texture patterns detected (texture complexity: 2.90).\n- The outfit shows a standard regular fit.\n\nAnalysis details:\n- Why: Dark heavy fabrics absorb heat and feel uncomfortable outdoors\n- Also: Most comfortable clothing works for outdoors\n- Additionally: Default fallback\n\nSuggestions for improvement:\n- Dark fabrics absorb heat; lighter colors are more comfortable for outdoor activities.\n- Heavy fabrics might be too warm or restrictive; try breathable, lighter materials.",
+                    "suggestions": [
+                        "Dark fabrics absorb heat; lighter colors are more comfortable for outdoor activities.",
+                        "Heavy fabrics might be too warm or restrictive; try breathable, lighter materials."
+                    ],
+                    "verdict": "AVOID",
+                    "confidence": 0.3
+                },
+                "matched_rules": [
+                    {
+                        "id": 29,
+                        "priority": 51,
+                        "conditions": {
+                            "color_dominance": "dark",
+                            "texture_density": "heavy",
+                            "occasion": "outdoor"
+                        },
+                        "verdict": "AVOID",
+                        "reason": "Dark heavy fabrics absorb heat and feel uncomfortable outdoors",
+                        "confidence": 0.85
+                    },
+                    {
+                        "id": 41,
+                        "priority": 104,
+                        "conditions": {
+                            "occasion": "outdoor"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Most comfortable clothing works for outdoors",
+                        "confidence": 0.5
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T18:09:37.741927"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T18:09:28.934072",
+        "completed_at": "2026-03-25T18:09:37.770066"
+    },
+    "abc4a1ecd48f47708c55a878a7b423c7": {
+        "job_id": "abc4a1ecd48f47708c55a878a7b423c7",
+        "type": "batch",
+        "status": "completed",
+        "metadata": {
+            "person_image": "person_002.jpg",
+            "cloth_images": [
+                "cloth_001.jpg",
+                "cloth_002.jpg"
+            ],
+            "occasion": "outdoor"
+        },
+        "progress": 100,
+        "stage": "Processing cloth_002.jpg",
+        "result": {
+            "batch_results": [
+                {
+                    "cloth": "cloth_001.jpg",
+                    "output_image_url": "/static/output/person_002_cloth_001_final.jpg",
+                    "suitability": {
+                        "verdict": "SUITABLE",
+                        "occasion_score": 89.5,
+                        "confidence": 0.3,
+                        "features": {
+                            "color_dominance": "neutral",
+                            "contrast_level": "high",
+                            "texture_density": "light",
+                            "silhouette_perception": "slim",
+                            "raw_values": {
+                                "color_v": 115.07409780055515,
+                                "color_s": 117.67905188981464,
+                                "contrast_std": 80.89018035705342,
+                                "lbp_entropy": 2.72583857233614,
+                                "aspect_ratio": 0.38186813186813184,
+                                "solidity": 0.893934303106965,
+                                "dominant_colors": [
+                                    "#3e6073",
+                                    "#f4f2f2",
+                                    "#dadde3"
+                                ]
+                            }
+                        },
+                        "explanation": {
+                            "short": "SUITABLE - Fitted neutral clothing allows free movement outdoors",
+                            "medium": "Great choice for outdoor!\nWhy: Fitted neutral clothing allows free movement outdoors",
+                            "detailed": "Great choice for outdoor!\n\nOutdoor wear should be comfortable, practical, and weather-appropriate.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 45%).\n- Strong contrast patterns are clearly visible (variation: 81).\n- Clean, smooth or minimally textured fabric detected (texture complexity: 2.73).\n- The outfit creates a fitted, structured silhouette.\n\nAnalysis details:\n- Why: Fitted neutral clothing allows free movement outdoors\n- Also: Most comfortable clothing works for outdoors\n- Additionally: Default fallback\n\n",
+                            "suggestions": [],
+                            "verdict": "SUITABLE",
+                            "confidence": 0.3
+                        },
+                        "matched_rules": [
+                            {
+                                "id": 32,
+                                "priority": 54,
+                                "conditions": {
+                                    "silhouette_perception": "slim",
+                                    "color_dominance": "neutral",
+                                    "occasion": "outdoor"
+                                },
+                                "verdict": "SUITABLE",
+                                "reason": "Fitted neutral clothing allows free movement outdoors",
+                                "confidence": 0.8
+                            },
+                            {
+                                "id": 41,
+                                "priority": 104,
+                                "conditions": {
+                                    "occasion": "outdoor"
+                                },
+                                "verdict": "SUITABLE",
+                                "reason": "Most comfortable clothing works for outdoors",
+                                "confidence": 0.5
+                            },
+                            {
+                                "id": 99,
+                                "priority": 999,
+                                "conditions": {},
+                                "verdict": "ACCEPTABLE",
+                                "reason": "Default fallback",
+                                "confidence": 0.1
+                            }
+                        ],
+                        "timestamp": "2026-03-25T18:12:48.975193"
+                    }
+                },
+                {
+                    "cloth": "cloth_002.jpg",
+                    "output_image_url": "/static/output/person_002_cloth_002_final.jpg",
+                    "suitability": {
+                        "verdict": "SUITABLE",
+                        "occasion_score": 89.5,
+                        "confidence": 0.3,
+                        "features": {
+                            "color_dominance": "neutral",
+                            "contrast_level": "high",
+                            "texture_density": "light",
+                            "silhouette_perception": "slim",
+                            "raw_values": {
+                                "color_v": 114.36315789473676,
+                                "color_s": 116.76442105263234,
+                                "contrast_std": 80.89018035705342,
+                                "lbp_entropy": 2.72583857233614,
+                                "aspect_ratio": 0.38186813186813184,
+                                "solidity": 0.893934303106965,
+                                "dominant_colors": [
+                                    "#f4f2f2",
+                                    "#3e5f72",
+                                    "#d9dde3"
+                                ]
+                            }
+                        },
+                        "explanation": {
+                            "short": "SUITABLE - Fitted neutral clothing allows free movement outdoors",
+                            "medium": "Great choice for outdoor!\nWhy: Fitted neutral clothing allows free movement outdoors",
+                            "detailed": "Great choice for outdoor!\n\nOutdoor wear should be comfortable, practical, and weather-appropriate.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 44%).\n- Strong contrast patterns are clearly visible (variation: 81).\n- Clean, smooth or minimally textured fabric detected (texture complexity: 2.73).\n- The outfit creates a fitted, structured silhouette.\n\nAnalysis details:\n- Why: Fitted neutral clothing allows free movement outdoors\n- Also: Most comfortable clothing works for outdoors\n- Additionally: Default fallback\n\n",
+                            "suggestions": [],
+                            "verdict": "SUITABLE",
+                            "confidence": 0.3
+                        },
+                        "matched_rules": [
+                            {
+                                "id": 32,
+                                "priority": 54,
+                                "conditions": {
+                                    "silhouette_perception": "slim",
+                                    "color_dominance": "neutral",
+                                    "occasion": "outdoor"
+                                },
+                                "verdict": "SUITABLE",
+                                "reason": "Fitted neutral clothing allows free movement outdoors",
+                                "confidence": 0.8
+                            },
+                            {
+                                "id": 41,
+                                "priority": 104,
+                                "conditions": {
+                                    "occasion": "outdoor"
+                                },
+                                "verdict": "SUITABLE",
+                                "reason": "Most comfortable clothing works for outdoors",
+                                "confidence": 0.5
+                            },
+                            {
+                                "id": 99,
+                                "priority": 999,
+                                "conditions": {},
+                                "verdict": "ACCEPTABLE",
+                                "reason": "Default fallback",
+                                "confidence": 0.1
+                            }
+                        ],
+                        "timestamp": "2026-03-25T18:13:00.470291"
+                    }
+                }
+            ]
+        },
+        "error": null,
+        "created_at": "2026-03-25T18:12:34.527204",
+        "completed_at": "2026-03-25T18:13:00.487715"
+    },
+    "05df3fea16e24b2e9c4b1e7b720627f1": {
+        "job_id": "05df3fea16e24b2e9c4b1e7b720627f1",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Sample_01.jpg",
+            "cloth_image": "test_cloth_shirt_1774424718395.png",
+            "occasion": "casual"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_dfd5df8f_cloth_dfd5df8f_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 86.5,
+                "confidence": 0.1,
+                "features": {
+                    "color_dominance": "neutral",
+                    "contrast_level": "high",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "bulky",
+                    "raw_values": {
+                        "color_v": 209.673405535499,
+                        "color_s": 10.942238267147992,
+                        "contrast_std": 84.73504703438785,
+                        "lbp_entropy": 2.830624960386854,
+                        "aspect_ratio": 0.7185430463576159,
+                        "solidity": 0.4054422132023072,
+                        "dominant_colors": [
+                            "#293f44",
+                            "#f4edec",
+                            "#c9cdd1"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Neutral tones are effortlessly versatile for casual occasions",
+                    "medium": "Great choice for casual!\nWhy: Neutral tones are effortlessly versatile for casual occasions",
+                    "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 82%).\n- Strong contrast patterns are clearly visible (variation: 85).\n- Complex or busy texture patterns detected (texture complexity: 2.83).\n- The outfit has a loose, relaxed or oversized silhouette.\n\nAnalysis details:\n- Why: Neutral tones are effortlessly versatile for casual occasions\n- Also: Relaxed fits are ideal for casual comfort\n- Additionally: Casual occasions accept most clothing choices\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.1
+                },
+                "matched_rules": [
+                    {
+                        "id": 23,
+                        "priority": 41,
+                        "conditions": {
+                            "color_dominance": "neutral",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Neutral tones are effortlessly versatile for casual occasions",
+                        "confidence": 0.9
+                    },
+                    {
+                        "id": 25,
+                        "priority": 43,
+                        "conditions": {
+                            "silhouette_perception": "bulky",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Relaxed fits are ideal for casual comfort",
+                        "confidence": 0.85
+                    },
+                    {
+                        "id": 40,
+                        "priority": 103,
+                        "conditions": {
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Casual occasions accept most clothing choices",
+                        "confidence": 0.6
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T19:54:09.034811"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T19:53:36.112877",
+        "completed_at": "2026-03-25T19:54:09.057034"
+    },
+    "b188248f7cd841bb8c89a1fd1756f4d3": {
+        "job_id": "b188248f7cd841bb8c89a1fd1756f4d3",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Sample_01.jpg",
+            "cloth_image": "test_cloth_shirt_1774424718395.png",
+            "occasion": "casual"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_e248390b_cloth_e248390b_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 86.5,
+                "confidence": 0.1,
+                "features": {
+                    "color_dominance": "neutral",
+                    "contrast_level": "high",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "bulky",
+                    "raw_values": {
+                        "color_v": 209.0376436079199,
+                        "color_s": 10.899780004888491,
+                        "contrast_std": 84.73504703438785,
+                        "lbp_entropy": 2.830624960386854,
+                        "aspect_ratio": 0.7185430463576159,
+                        "solidity": 0.4054422132023072,
+                        "dominant_colors": [
+                            "#c9cdd1",
+                            "#293f45",
+                            "#f3eceb"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Neutral tones are effortlessly versatile for casual occasions",
+                    "medium": "Great choice for casual!\nWhy: Neutral tones are effortlessly versatile for casual occasions",
+                    "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 81%).\n- Strong contrast patterns are clearly visible (variation: 85).\n- Complex or busy texture patterns detected (texture complexity: 2.83).\n- The outfit has a loose, relaxed or oversized silhouette.\n\nAnalysis details:\n- Why: Neutral tones are effortlessly versatile for casual occasions\n- Also: Relaxed fits are ideal for casual comfort\n- Additionally: Casual occasions accept most clothing choices\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.1
+                },
+                "matched_rules": [
+                    {
+                        "id": 23,
+                        "priority": 41,
+                        "conditions": {
+                            "color_dominance": "neutral",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Neutral tones are effortlessly versatile for casual occasions",
+                        "confidence": 0.9
+                    },
+                    {
+                        "id": 25,
+                        "priority": 43,
+                        "conditions": {
+                            "silhouette_perception": "bulky",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Relaxed fits are ideal for casual comfort",
+                        "confidence": 0.85
+                    },
+                    {
+                        "id": 40,
+                        "priority": 103,
+                        "conditions": {
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Casual occasions accept most clothing choices",
+                        "confidence": 0.6
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T19:54:38.366136"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T19:54:21.972545",
+        "completed_at": "2026-03-25T19:54:38.395950"
+    },
+    "43e5ba36713e41b0a997f0eb9e326437": {
+        "job_id": "43e5ba36713e41b0a997f0eb9e326437",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Sample_01.jpg",
+            "cloth_image": "pant_01.png",
+            "occasion": "office"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_fc88bd82_cloth_fc88bd82_final.jpg",
+            "suitability": {
+                "verdict": "ACCEPTABLE",
+                "occasion_score": 58.0,
+                "confidence": 0.2,
+                "features": {
+                    "color_dominance": "neutral",
+                    "contrast_level": "high",
+                    "texture_density": "light",
+                    "silhouette_perception": "bulky",
+                    "raw_values": {
+                        "color_v": 111.75515151515177,
+                        "color_s": 93.33616161616182,
+                        "contrast_std": 74.24199903988878,
+                        "lbp_entropy": 2.156652422608972,
+                        "aspect_ratio": 0.7185430463576159,
+                        "solidity": 0.4054422132023072,
+                        "dominant_colors": [
+                            "#476f4c",
+                            "#f9f9f4",
+                            "#494e54"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "ACCEPTABLE - Generally acceptable for most workplace environments",
+                    "medium": "This outfit works for office with some reservations.\nWhy: Generally acceptable for most workplace environments\nTip: Look for solid colors or very subtle patterns instead of high contrast designs.",
+                    "detailed": "This outfit works for office with some reservations.\n\nOffice wear should be neat, appropriate, and reflect workplace culture.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 43%).\n- Strong contrast patterns are clearly visible (variation: 74).\n- Clean, smooth or minimally textured fabric detected (texture complexity: 2.16).\n- The outfit has a loose, relaxed or oversized silhouette.\n\nAnalysis details:\n- Why: Generally acceptable for most workplace environments\n- Also: Default fallback\n\nSuggestions for improvement:\n- Look for solid colors or very subtle patterns instead of high contrast designs.\n- A more tailored or fitted silhouette would be more appropriate.",
+                    "suggestions": [
+                        "Look for solid colors or very subtle patterns instead of high contrast designs.",
+                        "A more tailored or fitted silhouette would be more appropriate."
+                    ],
+                    "verdict": "ACCEPTABLE",
+                    "confidence": 0.2
+                },
+                "matched_rules": [
+                    {
+                        "id": 38,
+                        "priority": 101,
+                        "conditions": {
+                            "occasion": "office"
+                        },
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Generally acceptable for most workplace environments",
+                        "confidence": 0.4
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T21:44:45.112178"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T21:44:32.017245",
+        "completed_at": "2026-03-25T21:44:45.154913"
+    },
+    "b54da6c0aee5498cab50f9f3d1464f1c": {
+        "job_id": "b54da6c0aee5498cab50f9f3d1464f1c",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Sample_01.jpg",
+            "cloth_image": "shirt_04.png",
+            "occasion": "casual"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_ee0b3421_cloth_ee0b3421_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 86.5,
+                "confidence": 0.1,
+                "features": {
+                    "color_dominance": "neutral",
+                    "contrast_level": "medium",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "bulky",
+                    "raw_values": {
+                        "color_v": 208.96449390567088,
+                        "color_s": 12.711711711711903,
+                        "contrast_std": 62.45345995007052,
+                        "lbp_entropy": 3.0545758141161214,
+                        "aspect_ratio": 0.7185430463576159,
+                        "solidity": 0.4054422132023072,
+                        "dominant_colors": [
+                            "#29323a",
+                            "#c6ccd0",
+                            "#6b895d"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Neutral tones are effortlessly versatile for casual occasions",
+                    "medium": "Great choice for casual!\nWhy: Neutral tones are effortlessly versatile for casual occasions",
+                    "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 81%).\n- Moderate contrast creates a balanced visual effect (variation: 62).\n- Complex or busy texture patterns detected (texture complexity: 3.05).\n- The outfit has a loose, relaxed or oversized silhouette.\n\nAnalysis details:\n- Why: Neutral tones are effortlessly versatile for casual occasions\n- Also: Relaxed fits are ideal for casual comfort\n- Additionally: Casual occasions accept most clothing choices\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.1
+                },
+                "matched_rules": [
+                    {
+                        "id": 23,
+                        "priority": 41,
+                        "conditions": {
+                            "color_dominance": "neutral",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Neutral tones are effortlessly versatile for casual occasions",
+                        "confidence": 0.9
+                    },
+                    {
+                        "id": 25,
+                        "priority": 43,
+                        "conditions": {
+                            "silhouette_perception": "bulky",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Relaxed fits are ideal for casual comfort",
+                        "confidence": 0.85
+                    },
+                    {
+                        "id": 40,
+                        "priority": 103,
+                        "conditions": {
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Casual occasions accept most clothing choices",
+                        "confidence": 0.6
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T21:56:57.001701"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T21:56:25.297218",
+        "completed_at": "2026-03-25T21:56:57.034163"
+    },
+    "e91b2b61fa7f4747b1a5213c64fdfe7a": {
+        "job_id": "e91b2b61fa7f4747b1a5213c64fdfe7a",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Sample_01.jpg",
+            "cloth_image": "pant_02.png",
+            "occasion": "casual"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_392b09c6_cloth_392b09c6_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 86.5,
+                "confidence": 0.1,
+                "features": {
+                    "color_dominance": "neutral",
+                    "contrast_level": "medium",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "bulky",
+                    "raw_values": {
+                        "color_v": 220.63436768149862,
+                        "color_s": 36.3277224824355,
+                        "contrast_std": 50.7735679115336,
+                        "lbp_entropy": 3.0973673076674713,
+                        "aspect_ratio": 0.7185430463576159,
+                        "solidity": 0.4054422132023072,
+                        "dominant_colors": [
+                            "#bdd5dc",
+                            "#344956",
+                            "#ab8b79"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Neutral tones are effortlessly versatile for casual occasions",
+                    "medium": "Great choice for casual!\nWhy: Neutral tones are effortlessly versatile for casual occasions",
+                    "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 86%).\n- Moderate contrast creates a balanced visual effect (variation: 51).\n- Complex or busy texture patterns detected (texture complexity: 3.10).\n- The outfit has a loose, relaxed or oversized silhouette.\n\nAnalysis details:\n- Why: Neutral tones are effortlessly versatile for casual occasions\n- Also: Relaxed fits are ideal for casual comfort\n- Additionally: Casual occasions accept most clothing choices\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.1
+                },
+                "matched_rules": [
+                    {
+                        "id": 23,
+                        "priority": 41,
+                        "conditions": {
+                            "color_dominance": "neutral",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Neutral tones are effortlessly versatile for casual occasions",
+                        "confidence": 0.9
+                    },
+                    {
+                        "id": 25,
+                        "priority": 43,
+                        "conditions": {
+                            "silhouette_perception": "bulky",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Relaxed fits are ideal for casual comfort",
+                        "confidence": 0.85
+                    },
+                    {
+                        "id": 40,
+                        "priority": 103,
+                        "conditions": {
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Casual occasions accept most clothing choices",
+                        "confidence": 0.6
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T22:20:07.385648"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T22:19:42.550432",
+        "completed_at": "2026-03-25T22:20:07.416134"
+    },
+    "d216da9e37c64e8b8f70a21edc3243ef": {
+        "job_id": "d216da9e37c64e8b8f70a21edc3243ef",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Sample_01.jpg",
+            "cloth_image": "pant_01.png",
+            "occasion": "casual"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_f24f7357_cloth_f24f7357_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 86.5,
+                "confidence": 0.1,
+                "features": {
+                    "color_dominance": "neutral",
+                    "contrast_level": "medium",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "bulky",
+                    "raw_values": {
+                        "color_v": 220.24749455337715,
+                        "color_s": 36.29992737835892,
+                        "contrast_std": 59.17606122987986,
+                        "lbp_entropy": 3.0976139684526554,
+                        "aspect_ratio": 0.7185430463576159,
+                        "solidity": 0.4054422132023072,
+                        "dominant_colors": [
+                            "#bdd5dc",
+                            "#3c4752",
+                            "#b58171"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Neutral tones are effortlessly versatile for casual occasions",
+                    "medium": "Great choice for casual!\nWhy: Neutral tones are effortlessly versatile for casual occasions",
+                    "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 86%).\n- Moderate contrast creates a balanced visual effect (variation: 59).\n- Complex or busy texture patterns detected (texture complexity: 3.10).\n- The outfit has a loose, relaxed or oversized silhouette.\n\nAnalysis details:\n- Why: Neutral tones are effortlessly versatile for casual occasions\n- Also: Relaxed fits are ideal for casual comfort\n- Additionally: Casual occasions accept most clothing choices\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.1
+                },
+                "matched_rules": [
+                    {
+                        "id": 23,
+                        "priority": 41,
+                        "conditions": {
+                            "color_dominance": "neutral",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Neutral tones are effortlessly versatile for casual occasions",
+                        "confidence": 0.9
+                    },
+                    {
+                        "id": 25,
+                        "priority": 43,
+                        "conditions": {
+                            "silhouette_perception": "bulky",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Relaxed fits are ideal for casual comfort",
+                        "confidence": 0.85
+                    },
+                    {
+                        "id": 40,
+                        "priority": 103,
+                        "conditions": {
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Casual occasions accept most clothing choices",
+                        "confidence": 0.6
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-25T22:49:36.484429"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-25T22:49:10.289008",
+        "completed_at": "2026-03-25T22:49:36.513633"
+    },
+    "0bd833d6dbd9428e932c1f81d2d3f9d5": {
+        "job_id": "0bd833d6dbd9428e932c1f81d2d3f9d5",
+        "type": "batch",
+        "status": "completed",
+        "metadata": {
+            "person_image": "person_001.jpg",
+            "cloth_images": [
+                "cloth_001.jpg",
+                "cloth_002.jpg"
+            ],
+            "occasion": "casual"
+        },
+        "progress": 100,
+        "stage": "Processing cloth_002.jpg",
+        "result": {
+            "batch_results": [
+                {
+                    "cloth": "cloth_001.jpg",
+                    "output_image_url": "/static/output/person_001_cloth_001_final.jpg",
+                    "suitability": {
+                        "verdict": "SUITABLE",
+                        "occasion_score": 86.5,
+                        "confidence": 0.1,
+                        "features": {
+                            "color_dominance": "neutral",
+                            "contrast_level": "medium",
+                            "texture_density": "heavy",
+                            "silhouette_perception": "slim",
+                            "raw_values": {
+                                "color_v": 133.25753474102146,
+                                "color_s": 94.83522829814112,
+                                "contrast_std": 36.648601207028456,
+                                "lbp_entropy": 3.236787385597738,
+                                "aspect_ratio": 0.38186813186813184,
+                                "solidity": 0.893934303106965,
+                                "dominant_colors": [
+                                    "#28475c",
+                                    "#8caaa4",
+                                    "#547085"
+                                ]
+                            }
+                        },
+                        "explanation": {
+                            "short": "SUITABLE - Neutral tones are effortlessly versatile for casual occasions",
+                            "medium": "Great choice for casual!\nWhy: Neutral tones are effortlessly versatile for casual occasions",
+                            "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 52%).\n- Moderate contrast creates a balanced visual effect (variation: 37).\n- Complex or busy texture patterns detected (texture complexity: 3.24).\n- The outfit creates a fitted, structured silhouette.\n\nAnalysis details:\n- Why: Neutral tones are effortlessly versatile for casual occasions\n- Also: Casual occasions accept most clothing choices\n- Additionally: Default fallback\n\n",
+                            "suggestions": [],
+                            "verdict": "SUITABLE",
+                            "confidence": 0.1
+                        },
+                        "matched_rules": [
+                            {
+                                "id": 23,
+                                "priority": 41,
+                                "conditions": {
+                                    "color_dominance": "neutral",
+                                    "occasion": "casual"
+                                },
+                                "verdict": "SUITABLE",
+                                "reason": "Neutral tones are effortlessly versatile for casual occasions",
+                                "confidence": 0.9
+                            },
+                            {
+                                "id": 40,
+                                "priority": 103,
+                                "conditions": {
+                                    "occasion": "casual"
+                                },
+                                "verdict": "SUITABLE",
+                                "reason": "Casual occasions accept most clothing choices",
+                                "confidence": 0.6
+                            },
+                            {
+                                "id": 99,
+                                "priority": 999,
+                                "conditions": {},
+                                "verdict": "ACCEPTABLE",
+                                "reason": "Default fallback",
+                                "confidence": 0.1
+                            }
+                        ],
+                        "timestamp": "2026-03-25T22:50:32.915647"
+                    }
+                },
+                {
+                    "cloth": "cloth_002.jpg",
+                    "output_image_url": "/static/output/person_001_cloth_002_final.jpg",
+                    "suitability": {
+                        "verdict": "SUITABLE",
+                        "occasion_score": 86.5,
+                        "confidence": 0.1,
+                        "features": {
+                            "color_dominance": "neutral",
+                            "contrast_level": "medium",
+                            "texture_density": "heavy",
+                            "silhouette_perception": "slim",
+                            "raw_values": {
+                                "color_v": 132.57160407160404,
+                                "color_s": 93.4273429273429,
+                                "contrast_std": 36.648601207028456,
+                                "lbp_entropy": 3.236787385597738,
+                                "aspect_ratio": 0.38186813186813184,
+                                "solidity": 0.893934303106965,
+                                "dominant_colors": [
+                                    "#546f84",
+                                    "#8fada4",
+                                    "#26465b"
+                                ]
+                            }
+                        },
+                        "explanation": {
+                            "short": "SUITABLE - Neutral tones are effortlessly versatile for casual occasions",
+                            "medium": "Great choice for casual!\nWhy: Neutral tones are effortlessly versatile for casual occasions",
+                            "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 51%).\n- Moderate contrast creates a balanced visual effect (variation: 37).\n- Complex or busy texture patterns detected (texture complexity: 3.24).\n- The outfit creates a fitted, structured silhouette.\n\nAnalysis details:\n- Why: Neutral tones are effortlessly versatile for casual occasions\n- Also: Casual occasions accept most clothing choices\n- Additionally: Default fallback\n\n",
+                            "suggestions": [],
+                            "verdict": "SUITABLE",
+                            "confidence": 0.1
+                        },
+                        "matched_rules": [
+                            {
+                                "id": 23,
+                                "priority": 41,
+                                "conditions": {
+                                    "color_dominance": "neutral",
+                                    "occasion": "casual"
+                                },
+                                "verdict": "SUITABLE",
+                                "reason": "Neutral tones are effortlessly versatile for casual occasions",
+                                "confidence": 0.9
+                            },
+                            {
+                                "id": 40,
+                                "priority": 103,
+                                "conditions": {
+                                    "occasion": "casual"
+                                },
+                                "verdict": "SUITABLE",
+                                "reason": "Casual occasions accept most clothing choices",
+                                "confidence": 0.6
+                            },
+                            {
+                                "id": 99,
+                                "priority": 999,
+                                "conditions": {},
+                                "verdict": "ACCEPTABLE",
+                                "reason": "Default fallback",
+                                "confidence": 0.1
+                            }
+                        ],
+                        "timestamp": "2026-03-25T22:50:44.512600"
+                    }
+                }
+            ]
+        },
+        "error": null,
+        "created_at": "2026-03-25T22:50:21.138239",
+        "completed_at": "2026-03-25T22:50:44.522241"
+    },
+    "e34e4315fcc54e79b50d7c2888a4b520": {
+        "job_id": "e34e4315fcc54e79b50d7c2888a4b520",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Sample_01.jpg",
+            "cloth_image": "hoodie_01.png",
+            "occasion": "casual"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_1ae58db3_cloth_1ae58db3_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 86.5,
+                "confidence": 0.1,
+                "features": {
+                    "color_dominance": "neutral",
+                    "contrast_level": "medium",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "bulky",
+                    "raw_values": {
+                        "color_v": 199.7337260677464,
+                        "color_s": 22.848306332842238,
+                        "contrast_std": 60.37321088114336,
+                        "lbp_entropy": 3.020913690222786,
+                        "aspect_ratio": 0.7185430463576159,
+                        "solidity": 0.4054422132023072,
+                        "dominant_colors": [
+                            "#ae8275",
+                            "#b6c3c7",
+                            "#2f3b44"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Neutral tones are effortlessly versatile for casual occasions",
+                    "medium": "Great choice for casual!\nWhy: Neutral tones are effortlessly versatile for casual occasions",
+                    "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 78%).\n- Moderate contrast creates a balanced visual effect (variation: 60).\n- Complex or busy texture patterns detected (texture complexity: 3.02).\n- The outfit has a loose, relaxed or oversized silhouette.\n\nAnalysis details:\n- Why: Neutral tones are effortlessly versatile for casual occasions\n- Also: Relaxed fits are ideal for casual comfort\n- Additionally: Casual occasions accept most clothing choices\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.1
+                },
+                "matched_rules": [
+                    {
+                        "id": 23,
+                        "priority": 41,
+                        "conditions": {
+                            "color_dominance": "neutral",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Neutral tones are effortlessly versatile for casual occasions",
+                        "confidence": 0.9
+                    },
+                    {
+                        "id": 25,
+                        "priority": 43,
+                        "conditions": {
+                            "silhouette_perception": "bulky",
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Relaxed fits are ideal for casual comfort",
+                        "confidence": 0.85
+                    },
+                    {
+                        "id": 40,
+                        "priority": 103,
+                        "conditions": {
+                            "occasion": "casual"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Casual occasions accept most clothing choices",
+                        "confidence": 0.6
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-28T16:40:04.174431"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-28T16:38:27.086415",
+        "completed_at": "2026-03-28T16:40:04.691378"
+    },
+    "548ddd729c054824a418c4d6789054c5": {
+        "job_id": "548ddd729c054824a418c4d6789054c5",
+        "type": "tryon",
+        "status": "queued",
+        "metadata": {
+            "person_image": "Sample_01.jpg",
+            "cloth_image": "hoodie_01.png",
+            "occasion": "casual"
+        },
+        "progress": 40,
+        "stage": "Stage 3: Garment Analysis",
+        "result": null,
+        "error": null,
+        "created_at": "2026-03-28T16:43:33.585137",
+        "completed_at": null
+    },
+    "13c17fc9270c4ef4b2519a577d5cd630": {
+        "job_id": "13c17fc9270c4ef4b2519a577d5cd630",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Sample_01.jpg",
+            "cloth_image": "hoodie_01.png",
+            "occasion": "outdoor"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_5009c6ff_cloth_5009c6ff_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 89.5,
+                "confidence": 0.3,
+                "features": {
+                    "color_dominance": "neutral",
+                    "contrast_level": "medium",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "bulky",
+                    "raw_values": {
+                        "color_v": 200.09294065413684,
+                        "color_s": 22.705934586354882,
+                        "contrast_std": 60.37321088114336,
+                        "lbp_entropy": 3.020913690222786,
+                        "aspect_ratio": 0.7185430463576159,
+                        "solidity": 0.4054422132023072,
+                        "dominant_colors": [
+                            "#2e3b44",
+                            "#b7c5c8",
+                            "#ae8375"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Natural neutral tones blend well with outdoor environments",
+                    "medium": "Great choice for outdoor!\nWhy: Natural neutral tones blend well with outdoor environments",
+                    "detailed": "Great choice for outdoor!\n\nOutdoor wear should be comfortable, practical, and weather-appropriate.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 78%).\n- Moderate contrast creates a balanced visual effect (variation: 60).\n- Complex or busy texture patterns detected (texture complexity: 3.02).\n- The outfit has a loose, relaxed or oversized silhouette.\n\nAnalysis details:\n- Why: Natural neutral tones blend well with outdoor environments\n- Also: Loose clothing gives freedom of movement but may catch on things\n- Additionally: Most comfortable clothing works for outdoors\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.3
+                },
+                "matched_rules": [
+                    {
+                        "id": 30,
+                        "priority": 52,
+                        "conditions": {
+                            "color_dominance": "neutral",
+                            "contrast_level": "medium",
+                            "occasion": "outdoor"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Natural neutral tones blend well with outdoor environments",
+                        "confidence": 0.85
+                    },
+                    {
+                        "id": 33,
+                        "priority": 55,
+                        "conditions": {
+                            "silhouette_perception": "bulky",
+                            "occasion": "outdoor"
+                        },
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Loose clothing gives freedom of movement but may catch on things",
+                        "confidence": 0.7
+                    },
+                    {
+                        "id": 41,
+                        "priority": 104,
+                        "conditions": {
+                            "occasion": "outdoor"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Most comfortable clothing works for outdoors",
+                        "confidence": 0.5
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-28T19:01:44.624540"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-28T18:59:00.778049",
+        "completed_at": "2026-03-28T19:01:44.738441"
+    },
+    "92664a2c7b2e4d638e0989de5d90ff91": {
+        "job_id": "92664a2c7b2e4d638e0989de5d90ff91",
+        "type": "tryon",
+        "status": "completed",
+        "metadata": {
+            "person_image": "Sample_01.jpg",
+            "cloth_image": "hoodie_01.png",
+            "occasion": "outdoor"
+        },
+        "progress": 100,
+        "stage": "Stage 7: Suitability Analysis",
+        "result": {
+            "output_image_url": "/static/output/person_debf2162_cloth_debf2162_final.jpg",
+            "suitability": {
+                "verdict": "SUITABLE",
+                "occasion_score": 89.5,
+                "confidence": 0.3,
+                "features": {
+                    "color_dominance": "neutral",
+                    "contrast_level": "medium",
+                    "texture_density": "heavy",
+                    "silhouette_perception": "bulky",
+                    "raw_values": {
+                        "color_v": 198.9003486345144,
+                        "color_s": 22.398750726322138,
+                        "contrast_std": 60.37321088114336,
+                        "lbp_entropy": 3.020913690222786,
+                        "aspect_ratio": 0.7185430463576159,
+                        "solidity": 0.4054422132023072,
+                        "dominant_colors": [
+                            "#2d3942",
+                            "#b5c2c6",
+                            "#ae8275"
+                        ]
+                    }
+                },
+                "explanation": {
+                    "short": "SUITABLE - Natural neutral tones blend well with outdoor environments",
+                    "medium": "Great choice for outdoor!\nWhy: Natural neutral tones blend well with outdoor environments",
+                    "detailed": "Great choice for outdoor!\n\nOutdoor wear should be comfortable, practical, and weather-appropriate.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 78%).\n- Moderate contrast creates a balanced visual effect (variation: 60).\n- Complex or busy texture patterns detected (texture complexity: 3.02).\n- The outfit has a loose, relaxed or oversized silhouette.\n\nAnalysis details:\n- Why: Natural neutral tones blend well with outdoor environments\n- Also: Loose clothing gives freedom of movement but may catch on things\n- Additionally: Most comfortable clothing works for outdoors\n\n",
+                    "suggestions": [],
+                    "verdict": "SUITABLE",
+                    "confidence": 0.3
+                },
+                "matched_rules": [
+                    {
+                        "id": 30,
+                        "priority": 52,
+                        "conditions": {
+                            "color_dominance": "neutral",
+                            "contrast_level": "medium",
+                            "occasion": "outdoor"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Natural neutral tones blend well with outdoor environments",
+                        "confidence": 0.85
+                    },
+                    {
+                        "id": 33,
+                        "priority": 55,
+                        "conditions": {
+                            "silhouette_perception": "bulky",
+                            "occasion": "outdoor"
+                        },
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Loose clothing gives freedom of movement but may catch on things",
+                        "confidence": 0.7
+                    },
+                    {
+                        "id": 41,
+                        "priority": 104,
+                        "conditions": {
+                            "occasion": "outdoor"
+                        },
+                        "verdict": "SUITABLE",
+                        "reason": "Most comfortable clothing works for outdoors",
+                        "confidence": 0.5
+                    },
+                    {
+                        "id": 99,
+                        "priority": 999,
+                        "conditions": {},
+                        "verdict": "ACCEPTABLE",
+                        "reason": "Default fallback",
+                        "confidence": 0.1
+                    }
+                ],
+                "timestamp": "2026-03-28T19:04:55.520205"
+            }
+        },
+        "error": null,
+        "created_at": "2026-03-28T19:04:25.130399",
+        "completed_at": "2026-03-28T19:04:56.412475"
+    }
+}

@@ -1,0 +1,113 @@
+{
+    "success": true,
+    "output_path": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_fc88bd82_cloth_fc88bd82_final.jpg",
+    "occasion": "office",
+    "intermediate_paths": {
+        "warped": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_fc88bd82_cloth_fc88bd82_warped.jpg",
+        "composed": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_fc88bd82_cloth_fc88bd82_composed.jpg",
+        "final": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_fc88bd82_cloth_fc88bd82_final.jpg"
+    },
+    "body_info": {
+        "left_shoulder": [
+            510,
+            556
+        ],
+        "right_shoulder": [
+            305,
+            526
+        ],
+        "left_hip": [
+            474,
+            870
+        ],
+        "right_hip": [
+            370,
+            878
+        ],
+        "left_elbow": [
+            536,
+            722
+        ],
+        "right_elbow": [
+            154,
+            452
+        ],
+        "shoulder_midpoint": [
+            407,
+            541
+        ],
+        "hip_midpoint": [
+            422,
+            874
+        ],
+        "shoulder_width": 205,
+        "torso_height": 314,
+        "center_x": 407
+    },
+    "garment_info": {
+        "dominant_color": [
+            72,
+            109,
+            77
+        ],
+        "contrast": "Low",
+        "texture": "Smooth / Solid",
+        "type": "Unknown"
+    },
+    "suitability": {
+        "verdict": "ACCEPTABLE",
+        "occasion_score": 58.0,
+        "confidence": 0.2,
+        "features": {
+            "color_dominance": "neutral",
+            "contrast_level": "high",
+            "texture_density": "light",
+            "silhouette_perception": "bulky",
+            "raw_values": {
+                "color_v": 111.75515151515177,
+                "color_s": 93.33616161616182,
+                "contrast_std": 74.24199903988878,
+                "lbp_entropy": 2.156652422608972,
+                "aspect_ratio": 0.7185430463576159,
+                "solidity": 0.4054422132023072,
+                "dominant_colors": [
+                    "#476f4c",
+                    "#f9f9f4",
+                    "#494e54"
+                ]
+            }
+        },
+        "explanation": {
+            "short": "ACCEPTABLE - Generally acceptable for most workplace environments",
+            "medium": "This outfit works for office with some reservations.\nWhy: Generally acceptable for most workplace environments\nTip: Look for solid colors or very subtle patterns instead of high contrast designs.",
+            "detailed": "This outfit works for office with some reservations.\n\nOffice wear should be neat, appropriate, and reflect workplace culture.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 43%).\n- Strong contrast patterns are clearly visible (variation: 74).\n- Clean, smooth or minimally textured fabric detected (texture complexity: 2.16).\n- The outfit has a loose, relaxed or oversized silhouette.\n\nAnalysis details:\n- Why: Generally acceptable for most workplace environments\n- Also: Default fallback\n\nSuggestions for improvement:\n- Look for solid colors or very subtle patterns instead of high contrast designs.\n- A more tailored or fitted silhouette would be more appropriate.",
+            "suggestions": [
+                "Look for solid colors or very subtle patterns instead of high contrast designs.",
+                "A more tailored or fitted silhouette would be more appropriate."
+            ],
+            "verdict": "ACCEPTABLE",
+            "confidence": 0.2
+        },
+        "matched_rules": [
+            {
+                "id": 38,
+                "priority": 101,
+                "conditions": {
+                    "occasion": "office"
+                },
+                "verdict": "ACCEPTABLE",
+                "reason": "Generally acceptable for most workplace environments",
+                "confidence": 0.4
+            },
+            {
+                "id": 99,
+                "priority": 999,
+                "conditions": {},
+                "verdict": "ACCEPTABLE",
+                "reason": "Default fallback",
+                "confidence": 0.1
+            }
+        ],
+        "timestamp": "2026-03-25T21:44:45.112178"
+    }
+}

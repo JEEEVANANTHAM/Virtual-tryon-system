@@ -1,0 +1,122 @@
+{
+    "success": true,
+    "output_path": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_c3e7ef99_cloth_c3e7ef99_final.jpg",
+    "occasion": "casual",
+    "intermediate_paths": {
+        "warped": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_c3e7ef99_cloth_c3e7ef99_warped.jpg",
+        "composed": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_c3e7ef99_cloth_c3e7ef99_composed.jpg",
+        "final": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_c3e7ef99_cloth_c3e7ef99_final.jpg"
+    },
+    "body_info": {
+        "left_shoulder": [
+            376,
+            172
+        ],
+        "right_shoulder": [
+            271,
+            172
+        ],
+        "left_hip": [
+            355,
+            321
+        ],
+        "right_hip": [
+            293,
+            322
+        ],
+        "left_elbow": [
+            391,
+            261
+        ],
+        "right_elbow": [
+            256,
+            257
+        ],
+        "shoulder_midpoint": [
+            323,
+            172
+        ],
+        "hip_midpoint": [
+            324,
+            321
+        ],
+        "shoulder_width": 105,
+        "torso_height": 149,
+        "center_x": 323
+    },
+    "garment_info": {
+        "dominant_color": [
+            194,
+            198,
+            202
+        ],
+        "contrast": "High",
+        "texture": "Smooth / Solid",
+        "type": "Unknown"
+    },
+    "suitability": {
+        "verdict": "SUITABLE",
+        "occasion_score": 89.5,
+        "confidence": 0.3,
+        "features": {
+            "color_dominance": "dark",
+            "contrast_level": "high",
+            "texture_density": "heavy",
+            "silhouette_perception": "medium",
+            "raw_values": {
+                "color_v": 65.82942959493009,
+                "color_s": 85.19564618352207,
+                "contrast_std": 85.24528802724724,
+                "lbp_entropy": 2.902881224353151,
+                "aspect_ratio": 0.5466666666666666,
+                "solidity": 0.9081120144534779,
+                "dominant_colors": [
+                    "#bfc3c7",
+                    "#2b4041",
+                    "#f4f1f0"
+                ]
+            }
+        },
+        "explanation": {
+            "short": "SUITABLE - Textured dark pieces are stylish and comfortable for everyday wear",
+            "medium": "Great choice for casual!\nWhy: Textured dark pieces are stylish and comfortable for everyday wear",
+            "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The outfit uses dark, subdued colors (brightness score: 25%).\n- Strong contrast patterns are clearly visible (variation: 85).\n- Complex or busy texture patterns detected (texture complexity: 2.90).\n- The outfit shows a standard regular fit.\n\nAnalysis details:\n- Why: Textured dark pieces are stylish and comfortable for everyday wear\n- Also: Casual occasions accept most clothing choices\n- Additionally: Default fallback\n\n",
+            "suggestions": [],
+            "verdict": "SUITABLE",
+            "confidence": 0.3
+        },
+        "matched_rules": [
+            {
+                "id": 24,
+                "priority": 42,
+                "conditions": {
+                    "color_dominance": "dark",
+                    "texture_density": "heavy",
+                    "occasion": "casual"
+                },
+                "verdict": "SUITABLE",
+                "reason": "Textured dark pieces are stylish and comfortable for everyday wear",
+                "confidence": 0.8
+            },
+            {
+                "id": 40,
+                "priority": 103,
+                "conditions": {
+                    "occasion": "casual"
+                },
+                "verdict": "SUITABLE",
+                "reason": "Casual occasions accept most clothing choices",
+                "confidence": 0.6
+            },
+            {
+                "id": 99,
+                "priority": 999,
+                "conditions": {},
+                "verdict": "ACCEPTABLE",
+                "reason": "Default fallback",
+                "confidence": 0.1
+            }
+        ],
+        "timestamp": "2026-03-25T13:26:49.970588"
+    }
+}

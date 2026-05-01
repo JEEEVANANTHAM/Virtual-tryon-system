@@ -1,0 +1,122 @@
+{
+    "success": true,
+    "output_path": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_002_cloth_001_final.jpg",
+    "occasion": "outdoor",
+    "intermediate_paths": {
+        "warped": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_002_cloth_001_warped.jpg",
+        "composed": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_002_cloth_001_composed.jpg",
+        "final": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_002_cloth_001_final.jpg"
+    },
+    "body_info": {
+        "left_shoulder": [
+            455,
+            265
+        ],
+        "right_shoulder": [
+            320,
+            266
+        ],
+        "left_hip": [
+            433,
+            506
+        ],
+        "right_hip": [
+            349,
+            500
+        ],
+        "left_elbow": [
+            467,
+            404
+        ],
+        "right_elbow": [
+            307,
+            406
+        ],
+        "shoulder_midpoint": [
+            387,
+            265
+        ],
+        "hip_midpoint": [
+            391,
+            503
+        ],
+        "shoulder_width": 135,
+        "torso_height": 241,
+        "center_x": 387
+    },
+    "garment_info": {
+        "dominant_color": [
+            239,
+            239,
+            239
+        ],
+        "contrast": "High",
+        "texture": "Smooth / Solid",
+        "type": "Unknown"
+    },
+    "suitability": {
+        "verdict": "SUITABLE",
+        "occasion_score": 89.5,
+        "confidence": 0.3,
+        "features": {
+            "color_dominance": "neutral",
+            "contrast_level": "high",
+            "texture_density": "light",
+            "silhouette_perception": "slim",
+            "raw_values": {
+                "color_v": 115.07409780055515,
+                "color_s": 117.67905188981464,
+                "contrast_std": 80.89018035705342,
+                "lbp_entropy": 2.72583857233614,
+                "aspect_ratio": 0.38186813186813184,
+                "solidity": 0.893934303106965,
+                "dominant_colors": [
+                    "#3e6073",
+                    "#f4f2f2",
+                    "#dadde3"
+                ]
+            }
+        },
+        "explanation": {
+            "short": "SUITABLE - Fitted neutral clothing allows free movement outdoors",
+            "medium": "Great choice for outdoor!\nWhy: Fitted neutral clothing allows free movement outdoors",
+            "detailed": "Great choice for outdoor!\n\nOutdoor wear should be comfortable, practical, and weather-appropriate.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 45%).\n- Strong contrast patterns are clearly visible (variation: 81).\n- Clean, smooth or minimally textured fabric detected (texture complexity: 2.73).\n- The outfit creates a fitted, structured silhouette.\n\nAnalysis details:\n- Why: Fitted neutral clothing allows free movement outdoors\n- Also: Most comfortable clothing works for outdoors\n- Additionally: Default fallback\n\n",
+            "suggestions": [],
+            "verdict": "SUITABLE",
+            "confidence": 0.3
+        },
+        "matched_rules": [
+            {
+                "id": 32,
+                "priority": 54,
+                "conditions": {
+                    "silhouette_perception": "slim",
+                    "color_dominance": "neutral",
+                    "occasion": "outdoor"
+                },
+                "verdict": "SUITABLE",
+                "reason": "Fitted neutral clothing allows free movement outdoors",
+                "confidence": 0.8
+            },
+            {
+                "id": 41,
+                "priority": 104,
+                "conditions": {
+                    "occasion": "outdoor"
+                },
+                "verdict": "SUITABLE",
+                "reason": "Most comfortable clothing works for outdoors",
+                "confidence": 0.5
+            },
+            {
+                "id": 99,
+                "priority": 999,
+                "conditions": {},
+                "verdict": "ACCEPTABLE",
+                "reason": "Default fallback",
+                "confidence": 0.1
+            }
+        ],
+        "timestamp": "2026-03-25T18:12:48.975193"
+    }
+}

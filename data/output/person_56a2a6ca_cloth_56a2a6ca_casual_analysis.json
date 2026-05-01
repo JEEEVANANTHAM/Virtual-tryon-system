@@ -1,0 +1,132 @@
+{
+    "success": true,
+    "output_path": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_56a2a6ca_cloth_56a2a6ca_final.jpg",
+    "occasion": "casual",
+    "intermediate_paths": {
+        "warped": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_56a2a6ca_cloth_56a2a6ca_warped.jpg",
+        "composed": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_56a2a6ca_cloth_56a2a6ca_composed.jpg",
+        "final": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_56a2a6ca_cloth_56a2a6ca_final.jpg"
+    },
+    "body_info": {
+        "left_shoulder": [
+            510,
+            556
+        ],
+        "right_shoulder": [
+            305,
+            526
+        ],
+        "left_hip": [
+            474,
+            870
+        ],
+        "right_hip": [
+            370,
+            878
+        ],
+        "left_elbow": [
+            536,
+            722
+        ],
+        "right_elbow": [
+            154,
+            452
+        ],
+        "shoulder_midpoint": [
+            407,
+            541
+        ],
+        "hip_midpoint": [
+            422,
+            874
+        ],
+        "shoulder_width": 205,
+        "torso_height": 314,
+        "center_x": 407
+    },
+    "garment_info": {
+        "dominant_color": [
+            254,
+            253,
+            254
+        ],
+        "contrast": "Low",
+        "texture": "Smooth / Solid",
+        "type": "Unknown"
+    },
+    "suitability": {
+        "verdict": "SUITABLE",
+        "occasion_score": 86.5,
+        "confidence": 0.1,
+        "features": {
+            "color_dominance": "neutral",
+            "contrast_level": "medium",
+            "texture_density": "light",
+            "silhouette_perception": "bulky",
+            "raw_values": {
+                "color_v": 229.63416370106765,
+                "color_s": 23.89608540925264,
+                "contrast_std": 33.103063262044664,
+                "lbp_entropy": 2.5717596584114526,
+                "aspect_ratio": 0.7185430463576159,
+                "solidity": 0.4054422132023072,
+                "dominant_colors": [
+                    "#e4d0e5",
+                    "#fcfaf9",
+                    "#41645c"
+                ]
+            }
+        },
+        "explanation": {
+            "short": "SUITABLE - Neutral tones are effortlessly versatile for casual occasions",
+            "medium": "Great choice for casual!\nWhy: Neutral tones are effortlessly versatile for casual occasions",
+            "detailed": "Great choice for casual!\n\nCasual occasions are relaxed - comfort and personal style come first.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 90%).\n- Moderate contrast creates a balanced visual effect (variation: 33).\n- Clean, smooth or minimally textured fabric detected (texture complexity: 2.57).\n- The outfit has a loose, relaxed or oversized silhouette.\n\nAnalysis details:\n- Why: Neutral tones are effortlessly versatile for casual occasions\n- Also: Relaxed fits are ideal for casual comfort\n- Additionally: Casual occasions accept most clothing choices\n\n",
+            "suggestions": [],
+            "verdict": "SUITABLE",
+            "confidence": 0.1
+        },
+        "matched_rules": [
+            {
+                "id": 23,
+                "priority": 41,
+                "conditions": {
+                    "color_dominance": "neutral",
+                    "occasion": "casual"
+                },
+                "verdict": "SUITABLE",
+                "reason": "Neutral tones are effortlessly versatile for casual occasions",
+                "confidence": 0.9
+            },
+            {
+                "id": 25,
+                "priority": 43,
+                "conditions": {
+                    "silhouette_perception": "bulky",
+                    "occasion": "casual"
+                },
+                "verdict": "SUITABLE",
+                "reason": "Relaxed fits are ideal for casual comfort",
+                "confidence": 0.85
+            },
+            {
+                "id": 40,
+                "priority": 103,
+                "conditions": {
+                    "occasion": "casual"
+                },
+                "verdict": "SUITABLE",
+                "reason": "Casual occasions accept most clothing choices",
+                "confidence": 0.6
+            },
+            {
+                "id": 99,
+                "priority": 999,
+                "conditions": {},
+                "verdict": "ACCEPTABLE",
+                "reason": "Default fallback",
+                "confidence": 0.1
+            }
+        ],
+        "timestamp": "2026-03-25T12:46:27.576757"
+    }
+}

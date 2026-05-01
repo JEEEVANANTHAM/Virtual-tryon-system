@@ -1,0 +1,110 @@
+{
+    "success": true,
+    "output_path": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\week4_test\\person_001_cloth_001_final.jpg",
+    "occasion": "party",
+    "intermediate_paths": {
+        "warped": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\week4_test\\person_001_cloth_001_warped.jpg",
+        "composed": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\week4_test\\person_001_cloth_001_composed.jpg",
+        "final": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\week4_test\\person_001_cloth_001_final.jpg"
+    },
+    "body_info": {
+        "left_shoulder": [
+            455,
+            265
+        ],
+        "right_shoulder": [
+            320,
+            266
+        ],
+        "left_hip": [
+            433,
+            506
+        ],
+        "right_hip": [
+            349,
+            500
+        ],
+        "left_elbow": [
+            467,
+            404
+        ],
+        "right_elbow": [
+            307,
+            406
+        ],
+        "shoulder_midpoint": [
+            387,
+            265
+        ],
+        "hip_midpoint": [
+            391,
+            503
+        ],
+        "shoulder_width": 135,
+        "torso_height": 241,
+        "center_x": 387
+    },
+    "garment_info": {
+        "dominant_color": [
+            239,
+            239,
+            239
+        ],
+        "contrast": "High",
+        "texture": "Smooth / Solid",
+        "type": "Unknown"
+    },
+    "suitability": {
+        "verdict": "SUITABLE",
+        "occasion_score": 86.5,
+        "confidence": 0.1,
+        "features": {
+            "color_dominance": "neutral",
+            "contrast_level": "high",
+            "texture_density": "light",
+            "silhouette_perception": "slim",
+            "raw_values": {
+                "color_v": 115.1122090469911,
+                "color_s": 117.43500219587112,
+                "contrast_std": 80.89018035705342,
+                "lbp_entropy": 2.72583857233614,
+                "aspect_ratio": 0.38186813186813184,
+                "solidity": 0.893934303106965,
+                "dominant_colors": [
+                    "#3e5e73",
+                    "#f4f2f2",
+                    "#d9dde3"
+                ]
+            }
+        },
+        "explanation": {
+            "short": "SUITABLE - Most clothing styles work for casual social events",
+            "medium": "Great choice for party!\nWhy: Most clothing styles work for casual social events",
+            "detailed": "Great choice for party!\n\nParties welcome self-expression, fun colors, and bold styles.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 45%).\n- Strong contrast patterns are clearly visible (variation: 81).\n- Clean, smooth or minimally textured fabric detected (texture complexity: 2.73).\n- The outfit creates a fitted, structured silhouette.\n\nAnalysis details:\n- Why: Most clothing styles work for casual social events\n- Also: Default fallback\n\n",
+            "suggestions": [],
+            "verdict": "SUITABLE",
+            "confidence": 0.1
+        },
+        "matched_rules": [
+            {
+                "id": 39,
+                "priority": 102,
+                "conditions": {
+                    "occasion": "party"
+                },
+                "verdict": "SUITABLE",
+                "reason": "Most clothing styles work for casual social events",
+                "confidence": 0.5
+            },
+            {
+                "id": 99,
+                "priority": 999,
+                "conditions": {},
+                "verdict": "ACCEPTABLE",
+                "reason": "Default fallback",
+                "confidence": 0.1
+            }
+        ],
+        "timestamp": "2026-03-25T02:01:42.028240"
+    }
+}

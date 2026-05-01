@@ -1,0 +1,7 @@
+{
+    "success": false,
+    "output_path": "",
+    "occasion": "casual",
+    "intermediate_paths": {},
+    "error": "cannot unpack non-iterable NoneType object"
+}

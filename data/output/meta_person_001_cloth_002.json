@@ -1,0 +1,45 @@
+{
+    "status": "Analysis Complete (Inference Skipped)",
+    "person": "person_001.jpg",
+    "garment": "cloth_002.jpg",
+    "body_geometry": {
+        "left_shoulder": [
+            455,
+            265
+        ],
+        "right_shoulder": [
+            320,
+            266
+        ],
+        "left_hip": [
+            433,
+            506
+        ],
+        "right_hip": [
+            349,
+            500
+        ],
+        "left_elbow": [
+            467,
+            404
+        ],
+        "right_elbow": [
+            307,
+            406
+        ],
+        "shoulder_width": 135,
+        "torso_height": 241,
+        "center_x": 387
+    },
+    "garment_features": {
+        "dominant_color": [
+            239,
+            239,
+            239
+        ],
+        "contrast": "High",
+        "texture": "Smooth / Solid",
+        "type": "Unknown"
+    },
+    "message": "GPU Engine not available for local inference."
+}

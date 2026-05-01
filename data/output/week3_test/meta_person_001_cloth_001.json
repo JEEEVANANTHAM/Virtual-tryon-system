@@ -1,0 +1,56 @@
+{
+    "success": true,
+    "stages": [],
+    "note": "Geometrically composed (Fallback)",
+    "output_path": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\week3_test\\person_001_cloth_001_final.jpg",
+    "body_info": {
+        "left_shoulder": [
+            455,
+            265
+        ],
+        "right_shoulder": [
+            320,
+            266
+        ],
+        "left_hip": [
+            433,
+            506
+        ],
+        "right_hip": [
+            349,
+            500
+        ],
+        "left_elbow": [
+            467,
+            404
+        ],
+        "right_elbow": [
+            307,
+            406
+        ],
+        "shoulder_midpoint": [
+            387,
+            265
+        ],
+        "hip_midpoint": [
+            391,
+            503
+        ],
+        "shoulder_width": 135,
+        "torso_height": 241,
+        "center_x": 387
+    },
+    "garment_info": {
+        "dominant_color": [
+            239,
+            239,
+            239
+        ],
+        "contrast": "High",
+        "texture": "Smooth / Solid",
+        "type": "Unknown"
+    },
+    "segmentation_stats": {
+        "upper_pixels": 46224
+    }
+}

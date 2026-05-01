@@ -1,0 +1,10 @@
+{
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}",
+        "${workspaceFolder}/frontend",
+        "${workspaceFolder}/api",
+        "${workspaceFolder}/modules"
+    ],
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true
+}

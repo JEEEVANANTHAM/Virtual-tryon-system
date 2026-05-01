@@ -1,0 +1,133 @@
+{
+    "success": true,
+    "output_path": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_debf2162_cloth_debf2162_final.jpg",
+    "occasion": "outdoor",
+    "intermediate_paths": {
+        "warped": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_debf2162_cloth_debf2162_warped.jpg",
+        "composed": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_debf2162_cloth_debf2162_composed.jpg",
+        "final": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_debf2162_cloth_debf2162_final.jpg"
+    },
+    "body_info": {
+        "left_shoulder": [
+            510,
+            556
+        ],
+        "right_shoulder": [
+            305,
+            526
+        ],
+        "left_hip": [
+            474,
+            870
+        ],
+        "right_hip": [
+            370,
+            878
+        ],
+        "left_elbow": [
+            536,
+            722
+        ],
+        "right_elbow": [
+            154,
+            452
+        ],
+        "shoulder_midpoint": [
+            407,
+            541
+        ],
+        "hip_midpoint": [
+            422,
+            874
+        ],
+        "shoulder_width": 205,
+        "torso_height": 314,
+        "center_x": 407
+    },
+    "garment_info": {
+        "dominant_color": [
+            71,
+            110,
+            76
+        ],
+        "contrast": "Medium",
+        "texture": "Smooth / Solid",
+        "type": "Unknown"
+    },
+    "suitability": {
+        "verdict": "SUITABLE",
+        "occasion_score": 89.5,
+        "confidence": 0.3,
+        "features": {
+            "color_dominance": "neutral",
+            "contrast_level": "medium",
+            "texture_density": "heavy",
+            "silhouette_perception": "bulky",
+            "raw_values": {
+                "color_v": 198.9003486345144,
+                "color_s": 22.398750726322138,
+                "contrast_std": 60.37321088114336,
+                "lbp_entropy": 3.020913690222786,
+                "aspect_ratio": 0.7185430463576159,
+                "solidity": 0.4054422132023072,
+                "dominant_colors": [
+                    "#2d3942",
+                    "#b5c2c6",
+                    "#ae8275"
+                ]
+            }
+        },
+        "explanation": {
+            "short": "SUITABLE - Natural neutral tones blend well with outdoor environments",
+            "medium": "Great choice for outdoor!\nWhy: Natural neutral tones blend well with outdoor environments",
+            "detailed": "Great choice for outdoor!\n\nOutdoor wear should be comfortable, practical, and weather-appropriate.\n\nFeatures detected:\n- The clothing shows neutral, understated tones (brightness score: 78%).\n- Moderate contrast creates a balanced visual effect (variation: 60).\n- Complex or busy texture patterns detected (texture complexity: 3.02).\n- The outfit has a loose, relaxed or oversized silhouette.\n\nAnalysis details:\n- Why: Natural neutral tones blend well with outdoor environments\n- Also: Loose clothing gives freedom of movement but may catch on things\n- Additionally: Most comfortable clothing works for outdoors\n\n",
+            "suggestions": [],
+            "verdict": "SUITABLE",
+            "confidence": 0.3
+        },
+        "matched_rules": [
+            {
+                "id": 30,
+                "priority": 52,
+                "conditions": {
+                    "color_dominance": "neutral",
+                    "contrast_level": "medium",
+                    "occasion": "outdoor"
+                },
+                "verdict": "SUITABLE",
+                "reason": "Natural neutral tones blend well with outdoor environments",
+                "confidence": 0.85
+            },
+            {
+                "id": 33,
+                "priority": 55,
+                "conditions": {
+                    "silhouette_perception": "bulky",
+                    "occasion": "outdoor"
+                },
+                "verdict": "ACCEPTABLE",
+                "reason": "Loose clothing gives freedom of movement but may catch on things",
+                "confidence": 0.7
+            },
+            {
+                "id": 41,
+                "priority": 104,
+                "conditions": {
+                    "occasion": "outdoor"
+                },
+                "verdict": "SUITABLE",
+                "reason": "Most comfortable clothing works for outdoors",
+                "confidence": 0.5
+            },
+            {
+                "id": 99,
+                "priority": 999,
+                "conditions": {},
+                "verdict": "ACCEPTABLE",
+                "reason": "Default fallback",
+                "confidence": 0.1
+            }
+        ],
+        "timestamp": "2026-03-28T19:04:55.520205"
+    }
+}

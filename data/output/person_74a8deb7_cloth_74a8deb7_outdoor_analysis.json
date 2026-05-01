@@ -1,0 +1,125 @@
+{
+    "success": true,
+    "output_path": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_74a8deb7_cloth_74a8deb7_final.jpg",
+    "occasion": "outdoor",
+    "intermediate_paths": {
+        "warped": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_74a8deb7_cloth_74a8deb7_warped.jpg",
+        "composed": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_74a8deb7_cloth_74a8deb7_composed.jpg",
+        "final": "C:\\Users\\sathy\\OneDrive\\Desktop\\Jeeva\\vitrual_tryon_system\\data\\output\\person_74a8deb7_cloth_74a8deb7_final.jpg"
+    },
+    "body_info": {
+        "left_shoulder": [
+            376,
+            172
+        ],
+        "right_shoulder": [
+            271,
+            172
+        ],
+        "left_hip": [
+            355,
+            321
+        ],
+        "right_hip": [
+            293,
+            322
+        ],
+        "left_elbow": [
+            391,
+            261
+        ],
+        "right_elbow": [
+            256,
+            257
+        ],
+        "shoulder_midpoint": [
+            323,
+            172
+        ],
+        "hip_midpoint": [
+            324,
+            321
+        ],
+        "shoulder_width": 105,
+        "torso_height": 149,
+        "center_x": 323
+    },
+    "garment_info": {
+        "dominant_color": [
+            194,
+            198,
+            202
+        ],
+        "contrast": "High",
+        "texture": "Smooth / Solid",
+        "type": "Unknown"
+    },
+    "suitability": {
+        "verdict": "AVOID",
+        "occasion_score": 16.0,
+        "confidence": 0.3,
+        "features": {
+            "color_dominance": "dark",
+            "contrast_level": "high",
+            "texture_density": "heavy",
+            "silhouette_perception": "medium",
+            "raw_values": {
+                "color_v": 65.96443341604588,
+                "color_s": 85.7320099255578,
+                "contrast_std": 85.24528802724724,
+                "lbp_entropy": 2.902881224353151,
+                "aspect_ratio": 0.5466666666666666,
+                "solidity": 0.9081120144534779,
+                "dominant_colors": [
+                    "#2b3f41",
+                    "#f3f0ef",
+                    "#bec2c6"
+                ]
+            }
+        },
+        "explanation": {
+            "short": "AVOID - Dark heavy fabrics absorb heat and feel uncomfortable outdoors",
+            "medium": "We recommend avoiding this for outdoor.\nWhy: Dark heavy fabrics absorb heat and feel uncomfortable outdoors\nTip: Dark fabrics absorb heat; lighter colors are more comfortable for outdoor activities.",
+            "detailed": "We recommend avoiding this for outdoor.\n\nOutdoor wear should be comfortable, practical, and weather-appropriate.\n\nFeatures detected:\n- The outfit uses dark, subdued colors (brightness score: 25%).\n- Strong contrast patterns are clearly visible (variation: 85).\n- Complex or busy texture patterns detected (texture complexity: 2.90).\n- The outfit shows a standard regular fit.\n\nAnalysis details:\n- Why: Dark heavy fabrics absorb heat and feel uncomfortable outdoors\n- Also: Most comfortable clothing works for outdoors\n- Additionally: Default fallback\n\nSuggestions for improvement:\n- Dark fabrics absorb heat; lighter colors are more comfortable for outdoor activities.\n- Heavy fabrics might be too warm or restrictive; try breathable, lighter materials.",
+            "suggestions": [
+                "Dark fabrics absorb heat; lighter colors are more comfortable for outdoor activities.",
+                "Heavy fabrics might be too warm or restrictive; try breathable, lighter materials."
+            ],
+            "verdict": "AVOID",
+            "confidence": 0.3
+        },
+        "matched_rules": [
+            {
+                "id": 29,
+                "priority": 51,
+                "conditions": {
+                    "color_dominance": "dark",
+                    "texture_density": "heavy",
+                    "occasion": "outdoor"
+                },
+                "verdict": "AVOID",
+                "reason": "Dark heavy fabrics absorb heat and feel uncomfortable outdoors",
+                "confidence": 0.85
+            },
+            {
+                "id": 41,
+                "priority": 104,
+                "conditions": {
+                    "occasion": "outdoor"
+                },
+                "verdict": "SUITABLE",
+                "reason": "Most comfortable clothing works for outdoors",
+                "confidence": 0.5
+            },
+            {
+                "id": 99,
+                "priority": 999,
+                "conditions": {},
+                "verdict": "ACCEPTABLE",
+                "reason": "Default fallback",
+                "confidence": 0.1
+            }
+        ],
+        "timestamp": "2026-03-25T18:09:19.667102"
+    }
+}
